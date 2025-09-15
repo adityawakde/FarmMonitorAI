@@ -1,0 +1,85 @@
+You are an expert full-stack developer building a **Smart India Hackathon (SIH) MVP**.  
+The project is: **Digital Krishi Officer – AI-powered bilingual farmer advisory system (English + Malayalam) for Kerala**.  
+
+---
+
+### Core Features
+
+1. **Farmer Interface (/farmer route)**
+   - Mobile-friendly web app (use TailwindCSS/Bootstrap).
+   - Chatbot-style UI with:
+     - Text input in English or Malayalam.
+     - Voice input (HTML5 Speech API).
+     - Image upload (for plant disease detection).
+   - Farmer can ask in Malayalam or English:
+     - If Malayalam → auto-translate to English for AI processing → reply translated back to Malayalam.
+     - If English → process directly.
+   - Toggle button to switch UI language (English ↔ Malayalam).
+   - Display chatbot responses in the same language the farmer used.
+
+2. **AI Engine**
+   - Use multilingual NLP (Hugging Face/Transformers or similar) for query understanding.
+   - Integrate **Google Translate API or Indic NLP** for Malayalam ↔ English conversion.
+   - Dummy **plant disease detection model** (can be a simple transfer learning model on PlantVillage or mocked for MVP).
+   - Knowledge Base stored in JSON/DB with bilingual entries:
+     ```json
+     {
+       "query": { "en": "leaf spot in banana", "ml": "വാഴയിൽ ഇല സ്പോട്ട്" },
+       "answer": { "en": "Use Mancozeb spray", "ml": "മാൻകോസെബ് സ്പ്രേ ഉപയോഗിക്കുക" }
+     }
+     ```
+   - Context-aware answers (consider crop type, district, season).
+   - If AI cannot answer → escalate to officer.
+
+3. **Officer Dashboard (/officer route)**
+   - Login system for agri officers.
+   - Officers see farmer queries in:
+     - Original language.
+     - Auto-translated English (for clarity).
+   - Officers can respond in English → system translates response to Malayalam if needed.
+   - Officers can mark queries as “solved” → updates knowledge base (continuous learning loop).
+   - Dashboard shows **analytics**:
+     - Number of queries handled.
+     - Most common pests/diseases.
+     - District-wise issues.
+
+4. **Backend & APIs**
+   - Use Python (FastAPI/Flask) or Node.js.
+   - Database: SQLite/Postgres to store:
+     - Farmer profiles (crop, district, season, history).
+     - Queries + responses.
+     - Knowledge base (bilingual).
+   - APIs to integrate:
+     - Translation (Google Translate API / Indic NLP).
+     - Weather (dummy OpenWeatherMap).
+   - REST endpoints for farmer queries, officer responses, and analytics.
+
+5. **Deployment Constraints**
+   - Must run fully on **Replit** (keep lightweight).
+   - Use **modular code** with clear folder structure:
+     - `/frontend` → farmer chatbot + officer dashboard.
+     - `/backend` → API + AI engine.
+     - `/models` → dummy ML models (plant disease).
+     - `/data` → bilingual JSON knowledge base.
+   - Provide **sample advisory data** in JSON for crops, pests, subsidies, and weather in both English & Malayalam.
+   - Comment code clearly so a student jury can understand.
+
+---
+
+### Output Required
+- `/farmer` → Bilingual farmer chatbot interface (English + Malayalam).
+- `/officer` → Officer dashboard (with bilingual query/response handling + analytics).
+- Backend AI logic (dummy NLP + translation + disease detection).
+- Database schema (SQLite/Postgres).
+- Example bilingual JSON knowledge base.
+- Instructions for running the project on Replit.
+
+---
+
+### Important Notes
+- Prioritize **working MVP** over perfection.
+- Use **dummy models and small JSON data** for quick demo.
+- Ensure **bilingual flow works end-to-end**:
+  - Farmer Malayalam query → AI → translated answer → reply in Malayalam.
+  - Officer English reply → translated → farmer sees in Malayalam.
+- System should feel like a **24x7 Digital Krishi Officer**: accessible, bilingual, always available.
