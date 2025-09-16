@@ -1,0 +1,70 @@
+{
+  "sample_knowledge_entries": [
+    {
+      "category": "rice_farming",
+      "subcategory": "diseases",
+      "question_en": "What causes brown spots on rice leaves?",
+      "question_ml": "നെല്ല് ഇലകളിൽ തവിട്ട് പാടുകൾ ഉണ്ടാകുന്നത് എന്തുകൊണ്ടാണ്?",
+      "answer_en": "Brown spots on rice leaves are typically caused by Brown Spot disease (Helminthosporium oryzae). This fungal disease is common in Kerala during humid conditions. Treatment: Apply Mancozeb 75% WP @ 2g/L every 7-10 days. Ensure proper plant spacing for air circulation and avoid overhead irrigation. Remove infected plant debris.",
+      "answer_ml": "നെല്ല് ഇലകളിലെ തവിട്ട് പാടുകൾ സാധാരണയായി ബ്രൗൺ സ്പോട്ട് രോഗം (ഹെൽമിന്തോസ്പോറിയം ഒറിസേ) മൂലമാണ്. ഈ ഫംഗൽ രോഗം കേരളത്തിൽ ഈർപ്പമുള്ള സമയങ്ങളിൽ സാധാരണമാണ്. ചികിത്സ: മാൻകോസെബ് 75% WP @ 2g/L 7-10 ദിവസം കൂടുമ്പോൾ തളിക്കുക. വായു സഞ്ചാരത്തിനായി ശരിയായ ചെടി അകലം ഉറപ്പാക്കുകയും മുകളിൽ നിന്നുള്ള ജലസേചനം ഒഴിവാക്കുകയും ചെയ്യുക. രോഗബാധിതമായ ചെടിയുടെ അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക.",
+      "keywords": ["brown spots", "rice disease", "fungal infection", "തവിട്ട് പാടുകൾ", "നെല്ല് രോഗം", "ഫംഗൽ ഇൻഫെക്ഷൻ"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "rice_farming", 
+      "subcategory": "nutrient_deficiency",
+      "question_en": "Why are my rice plant leaves turning yellow?",
+      "question_ml": "എന്റെ നെല്ല് ചെടിയുടെ ഇലകൾ മഞ്ഞയായി വരുന്നത് എന്തുകൊണ്ടാണ്?",
+      "answer_en": "Yellow leaves in rice plants can indicate several issues: 1) Nitrogen deficiency - Apply urea @ 2-3g per plant or 25kg per acre. 2) Iron deficiency in alkaline soils - Apply iron chelate @ 5kg per acre. 3) Tungro virus - Remove affected plants and control leafhoppers with Imidacloprid 17.8% SL @ 0.5ml/L. 4) Waterlogged conditions - Ensure proper drainage. Monitor plant recovery after 7-10 days of treatment.",
+      "answer_ml": "നെല്ല് ചെടികളിലെ മഞ്ഞ ഇലകൾ പല കാരണങ്ങളാൽ ഉണ്ടാകാം: 1) നൈട്രജൻ കുറവ് - ഒരു ചെടിക്ക് യൂറിയ @ 2-3g അല്ലെങ്കിൽ ഒരു ഏക്കറിന് 25kg പ്രയോഗിക്കുക. 2) ആൽക്കലൈൻ മണ്ണിൽ ഇരുമ്പിന്റെ കുറവ് - ഒരു ഏക്കറിന് അയൺ കീലേറ്റ് @ 5kg പ്രയോഗിക്കുക. 3) ടങ്‌ഗ്രോ വൈറസ് - ബാധിച്ച ചെടികൾ നീക്കം ചെയ്ത് ഇമിഡാക്ലോപ്രിഡ് 17.8% SL @ 0.5ml/L ഉപയോഗിച്ച് ഇലചാടികളെ നിയന്ത്രിക്കുക. 4) വെള്ളക്കെട്ട് - ശരിയായ ഡ്രെയിനേജ് ഉറപ്പാക്കുക. ചികിത്സയ്ക്ക് ശേഷം 7-10 ദിവസങ്ങൾക്കുള്ളിൽ ചെടിയുടെ വീണ്ടെടുപ്പ് നിരീക്ഷിക്കുക.",
+      "keywords": ["yellow leaves", "nitrogen deficiency", "iron deficiency", "tungro virus", "മഞ്ഞ ഇലകൾ", "നൈട്രജൻ കുറവ്", "ടങ്‌ഗ്രോ വൈറസ്"],
+      "district": "all",
+      "season": "all"
+    },
+    {
+      "category": "coconut_farming",
+      "subcategory": "diseases", 
+      "question_en": "How to treat coconut bud rot disease?",
+      "question_ml": "തേങ്ങയുടെ ബഡ് റോട്ട് രോഗത്തിന് എങ്ങനെ ചികിത്സ നൽകാം?",
+      "answer_en": "Coconut bud rot is caused by Phytophthora palmivora fungus. Treatment steps: 1) Remove all affected tissues using a sharp knife, cutting 2-3 inches below the infection. 2) Apply copper oxychloride paste (3g in 100ml water) to the cut surface. 3) Cover with polythene sheet to prevent rain entry. 4) Improve drainage around trees by digging channels. 5) Apply Bordeaux mixture (1%) as preventive spray during monsoon. 6) Apply organic matter around the base. Recovery takes 2-3 months with proper care.",
+      "answer_ml": "തേങ്ങയുടെ ബഡ് റോട്ട് ഫൈറ്റോഫ്തോറ പാൽമിവോറ ഫംഗസ് മൂലമാണ്. ചികിത്സാ ഘട്ടങ്ങൾ: 1) മൂർച്ചയുള്ള കത്തി ഉപയോഗിച്ച് ബാധിച്ച എല്ലാ ടിഷ്യുകളും നീക്കം ചെയ്യുക, അണുബാധയിൽ നിന്ന് 2-3 ഇഞ്ച് താഴെ മുറിക്കുക. 2) മുറിച്ച പ്രതലത്തിൽ കോപ്പർ ഓക്സിക്ലോറൈഡ് പേസ്റ്റ് (100ml വെള്ളത്തിൽ 3g) പ്രയോഗിക്കുക. 3) മഴ കയറാതിരിക്കാൻ പോളിത്തീൻ ഷീറ്റ് കൊണ്ട് മൂടുക. 4) ചാലുകൾ കുഴിച്ച് മരങ്ങൾക്ക് ചുറ്റും ഡ്രെയിനേജ് മെച്ചപ്പെടുത്തുക. 5) മൺസൂൺ സമയത്ത് പ്രതിരോധ തളിക്കലായി ബോർഡോ മിശ്രിതം (1%) പ്രയോഗിക്കുക. 6) അടിഭാഗത്ത് ജൈവവസ്തുക്കൾ പ്രയോഗിക്കുക. ശരിയായ പരിചരണത്തോടെ വീണ്ടെടുക്കാൻ 2-3 മാസമെടുക്കും.",
+      "keywords": ["coconut bud rot", "phytophthora", "copper oxychloride", "bordeaux mixture", "തേങ്ങ ബഡ് റോട്ട്", "ഫൈറ്റോഫ്തോറ", "കോപ്പർ ഓക്സിക്ലോറൈഡ്"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "pepper_farming",
+      "subcategory": "diseases",
+      "question_en": "What causes pepper leaf spots and how to control them?",
+      "question_ml": "കുരുമുളകിന്റെ ഇലപ്പാടുകൾക്ക് കാരണമെന്താണ്, എങ്ങനെ നിയന്ത്രിക്കാം?",
+      "answer_en": "Pepper leaf spots are primarily caused by Colletotrichum capsici (anthracnose) fungus. Control measures: 1) Spray copper oxychloride 50% WP @ 3g/L or Mancozeb 75% WP @ 2g/L every 10-14 days. 2) Remove infected leaves and burn them. 3) Improve air circulation by proper pruning. 4) Apply organic mulch to prevent soil splash on leaves. 5) Avoid overhead irrigation. 6) Use Trichoderma @ 5g per plant as bio-control agent. Prevention is better than cure - start preventive sprays before monsoon.",
+      "answer_ml": "കുരുമുളകിന്റെ ഇലപ്പാടുകൾ പ്രധാനമായും കലക്ടോട്രിക്കം കാപ്‌സിസി (ആന്ത്രാക്‌നോസ്) ഫംഗസ് മൂലമാണ്. നിയന്ത്രണ നടപടികൾ: 1) കോപ്പർ ഓക്സിക്ലോറൈഡ് 50% WP @ 3g/L അല്ലെങ്കിൽ മാൻകോസെബ് 75% WP @ 2g/L 10-14 ദിവസം കൂടുമ്പോൾ തളിക്കുക. 2) രോഗബാധിതമായ ഇലകൾ നീക്കം ചെയ്ത് കത്തിക്കുക. 3) ശരിയായ വെട്ടിമാറ്റൽ വഴി വായു സഞ്ചാരം മെച്ചപ്പെടുത്തുക. 4) ഇലകളിൽ മണ്ണ് തെറിക്കുന്നത് തടയാൻ ജൈവ മൾച്ച് പ്രയോഗിക്കുക. 5) മുകളിൽ നിന്നുള്ള ജലസേചനം ഒഴിവാക്കുക. 6) ബയോ കൺട്രോൾ ഏജന്റായി ഒരു ചെടിക്ക് ട്രൈക്കോഡെർമ @ 5g ഉപയോഗിക്കുക. ചികിത്സയേക്കാൾ പ്രതിരോധം നല്ലത് - മൺസൂണിന് മുമ്പ് പ്രതിരോധ തളിക്കൽ ആരംഭിക്കുക.",
+      "keywords": ["pepper leaf spots", "anthracnose", "colletotrichum", "copper oxychloride", "കുരുമുളക് ഇലപ്പാടുകൾ", "ആന്ത്രാക്‌നോസ്", "കോപ്പർ ഓക്സിക്ലോറൈഡ്"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "fertilizer_management",
+      "subcategory": "rice",
+      "question_en": "What is the recommended fertilizer schedule for rice in Kerala?",
+      "question_ml": "കേരളത്തിലെ നെല്ലിന് ശുപാർശ ചെയ്യുന്ന വള ഷെഡ്യൂൾ എന്താണ്?",
+      "answer_en": "Recommended fertilizer schedule for rice in Kerala: **Basal application (at transplanting):** DAP 100kg/ha + MOP (Muriate of Potash) 50kg/ha. **First top dressing (30-35 days after transplanting):** Urea 130kg/ha. **Second top dressing (55-60 days after transplanting):** Urea 65kg/ha + MOP 50kg/ha. **Additional:** Apply zinc sulphate @ 25kg/ha if deficiency symptoms appear. Always base applications on soil test recommendations for best results.",
+      "answer_ml": "കേരളത്തിലെ നെല്ലിന് ശുപാർശ ചെയ്യുന്ന വള ഷെഡ്യൂൾ: **അടിവള (നടീൽ സമയത്ത്):** DAP 100kg/ha + MOP (മ്യൂറിയേറ്റ് ഓഫ് പൊട്ടാഷ്) 50kg/ha. **ആദ്യ ടോപ് ഡ്രസ്സിംഗ് (നടീലിന് ശേഷം 30-35 ദിവസം):** യൂറിയ 130kg/ha. **രണ്ടാം ടോപ് ഡ്രസ്സിംഗ് (നടീലിന് ശേഷം 55-60 ദിവസം):** യൂറിയ 65kg/ha + MOP 50kg/ha. **അധിക:** കുറവിന്റെ ലക്ഷണങ്ങൾ കാണിക്കുകയാണെങ്കിൽ സിങ്ക് സൾഫേറ്റ് @ 25kg/ha പ്രയോഗിക്കുക. മികച്ച ഫലങ്ങൾക്കായി എല്ലായ്പ്പോഴും മണ്ണ് പരിശോധന ശുപാർശകളിൽ അധിഷ്ഠിതമായ പ്രയോഗം നടത്തുക.",
+      "keywords": ["rice fertilizer", "NPK schedule", "DAP", "urea", "MOP", "നെല്ല് വളം", "DAP", "യൂറിയ", "MOP"],
+      "district": "all",
+      "season": "all"
+    },
+    {
+      "category": "irrigation",
+      "subcategory": "water_management",
+      "question_en": "What is the best irrigation schedule for coconut trees during summer?",
+      "question_ml": "വേനൽക്കാലത്ത് തേങ്ങാ മരങ്ങൾക്കുള്ള ഏറ്റവും നല്ല ജലസേചന ഷെഡ്യൂൾ എന്താണ്?",
+      "answer_en": "Summer irrigation schedule for coconut trees: **Water requirement:** 150-200 liters per week per mature tree. **Method:** Install drip irrigation with 8 drippers per tree (4L/hour capacity each). **Schedule:** Water every alternate day for 4-5 hours early morning (6-11 AM). **Mulching:** Apply coconut husk or dried leaves around trees in 2m radius to conserve moisture. **Monitoring:** Check soil moisture at 30cm depth - water when it feels dry. **Rainy season:** Reduce frequency but maintain mulch year-round.",
+      "answer_ml": "വേനൽക്കാലത്ത് തേങ്ങാ മരങ്ങൾക്കുള്ള ജലസേചന ഷെഡ്യൂൾ: **ജല ആവശ്യകത:** ഒരു പൂർണവളർച്ചയെത്തിയ മരത്തിന് ആഴ്ചയിൽ 150-200 ലിറ്റർ. **രീതി:** ഒരു മരത്തിന് 8 ഡ്രിപ്പറുകളുള്ള (ഓരോന്നിനും 4L/മണിക്കൂർ ശേഷി) ഡ്രിപ് ഇറിഗേഷൻ സ്ഥാപിക്കുക. **ഷെഡ്യൂൾ:** അതിരാവിലെ (6-11 AM) ഒരു ദിവസം വിട്ട് 4-5 മണിക്കൂർ വെള്ളം നൽകുക. **മൾച്ചിംഗ്:** ഈർപ്പം സംരക്ഷിക്കാൻ മരങ്ങൾക്ക് ചുറ്റും 2m ആരത്തിൽ തേങ്ങാ പുറം അല്ലെങ്കിൽ ഉണങ്ങിയ ഇലകൾ പ്രയോഗിക്കുക. **നിരീക്ഷണം:** 30cm ആഴത്തിൽ മണ്ണിന്റെ ഈർപ്പം പരിശോധിക്കുക - ഉണങ്ങിയതായി തോന്നുമ്പോൾ വെള്ളം നൽകുക. **മഴക്കാലം:** ആവൃത്തി കുറയ്ക്കുക എന്നാൽ വർഷം മുഴുവനും മൾച്ച് നിലനിർത്തുക.",
+      "keywords": ["coconut irrigation", "drip irrigation", "summer watering", "mulching", "തേങ്ങ ജലസേചനം", "ഡ്രിപ് ഇറിഗേഷൻ", "വേനൽ ജലസേചനം"],
+      "district": "all",
+      "season": "summer"
+    }
+  ]
+}

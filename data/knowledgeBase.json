@@ -1,0 +1,114 @@
+{
+  "knowledge_entries": [
+    {
+      "category": "rice_farming",
+      "subcategory": "diseases",
+      "question_en": "What causes brown spots on rice leaves?",
+      "question_ml": "നെല്ല് ഇലകളിൽ തവിട്ട് പാടുകൾ ഉണ്ടാകുന്നത് എന്തുകൊണ്ടാണ്?",
+      "answer_en": "Brown spots on rice leaves are typically caused by Brown Spot disease (Helminthosporium oryzae). This fungal disease is common in Kerala during humid conditions. Apply Mancozeb 75% WP @ 2g/L every 7-10 days. Ensure proper plant spacing and avoid overhead irrigation.",
+      "answer_ml": "നെല്ല് ഇലകളിലെ തവിട്ട് പാടുകൾ സാധാരണയായി ബ്രൗൺ സ്പോട്ട് രോഗം (ഹെൽമിന്തോസ്പോറിയം ഒറിസേ) മൂലമാണ്. ഈ ഫംഗൽ രോഗം കേരളത്തിൽ ഈർപ്പമുള്ള സമയങ്ങളിൽ സാധാരണമാണ്. മാൻകോസെബ് 75% WP @ 2g/L 7-10 ദിവസം കൂടുമ്പോൾ തളിക്കുക. ശരിയായ ചെടി അകലവും മുകളിൽ നിന്നുള്ള ജലസേചനം ഒഴിവാക്കലും ഉറപ്പാക്കുക.",
+      "keywords": ["brown spots", "rice disease", "fungal infection", "തവിട്ട് പാടുകൾ", "നെല്ല് രോഗം"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "rice_farming", 
+      "subcategory": "diseases",
+      "question_en": "Why are my rice plant leaves turning yellow?",
+      "question_ml": "എന്റെ നെല്ല് ചെടിയുടെ ഇലകൾ മഞ്ഞയായി വരുന്നത് എന്തുകൊണ്ടാണ്?",
+      "answer_en": "Yellow leaves in rice plants can indicate nitrogen deficiency, tungro virus, or waterlogged conditions. For nitrogen deficiency, apply urea @ 2-3g per plant. If virus is suspected, remove affected plants and control leafhoppers with insecticides. Ensure proper drainage in fields.",
+      "answer_ml": "നെല്ല് ചെടികളിലെ മഞ്ഞ ഇലകൾ നൈട്രജൻ കുറവ്, ടങ്‌ഗ്രോ വൈറസ്, അല്ലെങ്കിൽ വെള്ളം കെട്ടിനിൽക്കുന്ന അവസ്ഥ എന്നിവയെ സൂചിപ്പിക്കാം. നൈട്രജൻ കുറവിന് യൂറിയ @ ഒരു ചെടിക്ക് 2-3g പ്രയോഗിക്കുക. വൈറസ് സംശയമുണ്ടെങ്കിൽ, ബാധിച്ച ചെടികൾ നീക്കം ചെയ്ത് കീടനാശിനികൾ ഉപയോഗിച്ച് ഇലചാടികളെ നിയന്ത്രിക്കുക. വയലുകളിൽ ശരിയായ ഡ്രെയിനേജ് ഉറപ്പാക്കുക.",
+      "keywords": ["yellow leaves", "nitrogen deficiency", "tungro virus", "മഞ്ഞ ഇലകൾ", "നൈട്രജൻ കുറവ്"],
+      "district": "all",
+      "season": "all"
+    },
+    {
+      "category": "coconut_farming",
+      "subcategory": "diseases", 
+      "question_en": "How to treat coconut bud rot disease?",
+      "question_ml": "തേങ്ങയുടെ ബഡ് റോട്ട് രോഗത്തിന് എങ്ങനെ ചികിത്സ നൽകാം?",
+      "answer_en": "Coconut bud rot is caused by Phytophthora palmivora. Remove affected tissues, apply copper oxychloride paste (3g in 100ml water) to the cut surface. Improve drainage around trees. Apply Bordeaux mixture (1%) as preventive spray during monsoon.",
+      "answer_ml": "തേങ്ങയുടെ ബഡ് റോട്ട് ഫൈറ്റോഫ്തോറ പാൽമിവോറ മൂലമാണ്. ബാധിച്ച ടിഷ്യുകൾ നീക്കം ചെയ്യുക, മുറിച്ച പ്രതലത്തിൽ കോപ്പർ ഓക്സിക്ലോറൈഡ് പേസ്റ്റ് (100ml വെള്ളത്തിൽ 3g) പ്രയോഗിക്കുക. മരങ്ങൾക്ക് ചുറ്റും ഡ്രെയിനേജ് മെച്ചപ്പെടുത്തുക. മൺസൂൺ സമയത്ത് പ്രതിരോധ തളിക്കലായി ബോർഡോ മിശ്രിതം (1%) പ്രയോഗിക്കുക.",
+      "keywords": ["coconut bud rot", "phytophthora", "copper oxychloride", "തേങ്ങ ബഡ് റോട്ട്", "കോപ്പർ ഓക്സിക്ലോറൈഡ്"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "pepper_farming",
+      "subcategory": "diseases",
+      "question_en": "What causes pepper leaf spots and how to control them?",
+      "question_ml": "കുരുമുളകിന്റെ ഇലപ്പാടുകൾക്ക് കാരണമെന്താണ്, എങ്ങനെ നിയന്ത്രിക്കാം?",
+      "answer_en": "Pepper leaf spots are caused by Colletotrichum capsici (anthracnose). Spray copper oxychloride 50% WP @ 3g/L or Mancozeb 75% WP @ 2g/L. Remove infected leaves and improve air circulation. Apply organic mulch to prevent soil splash.",
+      "answer_ml": "കുരുമുളകിന്റെ ഇലപ്പാടുകൾ കലക്ടോട്രിക്കം കാപ്‌സിസി (ആന്ത്രാക്‌നോസ്) മൂലമാണ്. കോപ്പർ ഓക്സിക്ലോറൈഡ് 50% WP @ 3g/L അല്ലെങ്കിൽ മാൻകോസെബ് 75% WP @ 2g/L തളിക്കുക. രോഗബാധിതമായ ഇലകൾ നീക്കം ചെയ്ത് വായു സഞ്ചാരം മെച്ചപ്പെടുത്തുക. മണ്ണ് തെറിക്കുന്നത് തടയാൻ ജൈവ മൾച്ച് പ്രയോഗിക്കുക.",
+      "keywords": ["pepper leaf spots", "anthracnose", "colletotrichum", "കുരുമുളക് ഇലപ്പാടുകൾ", "ആന്ത്രാക്‌നോസ്"],
+      "district": "all",
+      "season": "monsoon"
+    },
+    {
+      "category": "banana_farming",
+      "subcategory": "diseases",
+      "question_en": "How to manage banana panama disease?",
+      "question_ml": "വാഴയുടെ പനാമ രോഗം എങ്ങനെ കൈകാര്യം ചെയ്യാം?",
+      "answer_en": "Panama disease (Fusarium wilt) has no direct cure. Use resistant varieties like Nendran, Grand Naine. Practice crop rotation, avoid waterlogging, use disease-free planting material. Apply Trichoderma @ 5g/plant as soil treatment.",
+      "answer_ml": "പനാമ രോഗത്തിന് (ഫ്യൂസേറിയം വിൽറ്റ്) നേരിട്ടുള്ള ചികിത്സയില്ല. നേന്ത്രൻ, ഗ്രാൻഡ് നെയിൻ പോലുള്ള പ്രതിരോധശേഷിയുള്ള ഇനങ്ങൾ ഉപയോഗിക്കുക. വിള ഭ്രമണം, വെള്ളക്കെട്ട് ഒഴിവാക്കൽ, രോഗരഹിത നടീൽ വസ്തുക്കൾ ഉപയോഗിക്കുക. മണ്ണ് ചികിത്സയായി ട്രൈക്കോഡെർമ @ ഒരു ചെടിക്ക് 5g പ്രയോഗിക്കുക.",
+      "keywords": ["banana panama disease", "fusarium wilt", "resistant varieties", "വാഴ പനാമ രോഗം", "ഫ്യൂസേറിയം വിൽറ്റ്"],
+      "district": "all", 
+      "season": "all"
+    },
+    {
+      "category": "fertilizer_management",
+      "subcategory": "rice",
+      "question_en": "What is the recommended fertilizer schedule for rice in Kerala?",
+      "question_ml": "കേരളത്തിലെ നെല്ലിന് ശുപാർശ ചെയ്യുന്ന വള ഷെഡ്യൂൾ എന്താണ്?",
+      "answer_en": "For rice in Kerala: Basal dose - DAP 100kg/ha + MOP 50kg/ha. First top dressing (30-35 days) - Urea 130kg/ha. Second top dressing (55-60 days) - Urea 65kg/ha + MOP 50kg/ha. Apply based on soil test recommendations.",
+      "answer_ml": "കേരളത്തിലെ നെല്ലിന്: അടിവള - DAP 100kg/ha + MOP 50kg/ha. ആദ്യ ടോപ് ഡ്രസ്സിംഗ് (30-35 ദിവസം) - യൂറിയ 130kg/ha. രണ്ടാം ടോപ് ഡ്രസ്സിംഗ് (55-60 ദിവസം) - യൂറിയ 65kg/ha + MOP 50kg/ha. മണ്ണ് പരിശോധന ശുപാർശകൾ അനുസരിച്ച് പ്രയോഗിക്കുക.",
+      "keywords": ["rice fertilizer", "NPK schedule", "DAP", "നെല്ല് വളം", "DAP", "യൂറിയ"],
+      "district": "all",
+      "season": "all"
+    },
+    {
+      "category": "pest_control",
+      "subcategory": "rice",
+      "question_en": "How to control brown planthopper in rice?",
+      "question_ml": "നെല്ലിലെ തവിട്ട് ഇലചാടിയെ എങ്ങനെ നിയന്ത്രിക്കാം?",
+      "answer_en": "Brown planthopper (BPH) can be controlled using Imidacloprid 17.8% SL @ 0.5ml/L or Thiamethoxam 25% WG @ 0.2g/L. Use pheromone traps, maintain proper spacing, avoid excessive nitrogen fertilization. Remove weeds from field borders.",
+      "answer_ml": "ബ്രൗൺ പ്ലാന്റ്ഹോപ്പറിനെ ഇമിഡാക്ലോപ്രിഡ് 17.8% SL @ 0.5ml/L അല്ലെങ്കിൽ തയാമെതോക്സാം 25% WG @ 0.2g/L ഉപയോഗിച്ച് നിയന്ത്രിക്കാം. ഫെറോമോൺ ട്രാപ്പുകൾ, ശരിയായ അകലം, അധിക നൈട്രജൻ വളം ഒഴിവാക്കൽ. വയലിന്റെ അതിർത്തികളിൽ നിന്ന് കളകൾ നീക്കം ചെയ്യുക.",
+      "keywords": ["brown planthopper", "BPH", "imidacloprid", "തവിട്ട് ഇലചാടി", "ഇമിഡാക്ലോപ്രിഡ്"],
+      "district": "all",
+      "season": "all"
+    },
+    {
+      "category": "irrigation",
+      "subcategory": "water_management",
+      "question_en": "What is the best irrigation schedule for coconut trees?",
+      "question_ml": "തേങ്ങാ മരങ്ങൾക്കുള്ള ഏറ്റവും നല്ല ജലസേചന ഷെഡ്യൂൾ എന്താണ്?",
+      "answer_en": "Coconut trees need 150-200 liters water per week during summer. Install drip irrigation with 8 drippers per tree. Water every alternate day during peak summer. Mulch around trees to conserve moisture. Reduce frequency during monsoon.",
+      "answer_ml": "വേനൽക്കാലത്ത് തേങ്ങാ മരങ്ങൾക്ക് ആഴ്ചയിൽ 150-200 ലിറ്റർ വെള്ളം ആവശ്യമാണ്. ഒരു മരത്തിന് 8 ഡ്രിപ്പറുകളുള്ള ഡ്രിപ് ഇറിഗേഷൻ സ്ഥാപിക്കുക. കഠിന വേനൽക്കാലത്ത് ഒരു ദിവസം വിട്ട് വെള്ളം നൽകുക. ഈർപ്പം സംരക്ഷിക്കാൻ മരങ്ങൾക്ക് ചുറ്റും മൾച്ച് ചെയ്യുക. മൺസൂൺ സമയത്ത് ആവൃത്തി കുറയ്ക്കുക.",
+      "keywords": ["coconut irrigation", "drip irrigation", "water management", "തേങ്ങ ജലസേചനം", "ഡ്രിപ് ഇറിഗേഷൻ"],
+      "district": "all",
+      "season": "summer"
+    },
+    {
+      "category": "weather_advisory",
+      "subcategory": "monsoon_preparation",
+      "question_en": "How to prepare crops for monsoon season in Kerala?",
+      "question_ml": "കേരളത്തിലെ മൺസൂൺ സീസണിനായി വിളകളെ എങ്ങനെ തയ്യാറാക്കാം?",
+      "answer_en": "Before monsoon: Clean drainage channels, apply preventive fungicide sprays, harvest mature crops, stake tall plants. During monsoon: Monitor for diseases, avoid field operations during heavy rain, ensure proper drainage. Apply potash for strong stems.",
+      "answer_ml": "മൺസൂണിന് മുമ്പ്: ഡ്രെയിനേജ് ചാനലുകൾ വൃത്തിയാക്കുക, പ്രതിരോധ ഫംഗിസൈഡ് തളിക്കുക, പാകമായ വിളകൾ വിളവെടുക്കുക, ഉയരമുള്ള ചെടികൾക്ക് താങ്ങ് നൽകുക. മൺസൂൺ സമയത്ത്: രോഗങ്ങൾ നിരീക്ഷിക്കുക, കനത്ത മഴയിൽ വയൽ പ്രവർത്തനങ്ങൾ ഒഴിവാക്കുക, ശരിയായ ഡ്രെയിനേജ് ഉറപ്പാക്കുക. ശക്തമായ തണ്ടിനായി പൊട്ടാഷ് പ്രയോഗിക്കുക.",
+      "keywords": ["monsoon preparation", "drainage", "fungicide", "മൺസൂൺ തയ്യാറെടുപ്പ്", "ഡ്രെയിനേജ്"],
+      "district": "all",
+      "season": "pre_monsoon"
+    },
+    {
+      "category": "organic_farming",
+      "subcategory": "natural_pesticides",
+      "question_en": "What are some organic pesticides for vegetable crops?",
+      "question_ml": "പച്ചക്കറി വിളകൾക്കുള്ള ചില ജൈവ കീടനാശിനികൾ എന്തൊക്കെയാണ്?",
+      "answer_en": "Organic pesticides: Neem oil @ 5ml/L for aphids and whiteflies, Panchagavya @ 30ml/L as growth promoter, Tobacco decoction for caterpillars, Cow urine + neem for general pests. Bordeaux mixture for fungal diseases.",
+      "answer_ml": "ജൈവ കീടനാശിനികൾ: മുഞ്ഞകൾക്കും വെള്ള ഈച്ചകൾക്കും വേപ്പെണ്ണ @ 5ml/L, വളർച്ച പ്രോത്സാഹകമായി പഞ്ചഗവ്യ @ 30ml/L, കാറ്റർപില്ലറുകൾക്ക് പുകയില കഷായം, സാധാരണ കീടങ്ങൾക്ക് പശുമൂത്രം + വേപ്പ്. ഫംഗൽ രോഗങ്ങൾക്ക് ബോർഡോ മിശ്രിതം.",
+      "keywords": ["organic pesticides", "neem oil", "panchagavya", "ജൈവ കീടനാശിനികൾ", "വേപ്പെണ്ണ", "പഞ്ചഗവ്യ"],
+      "district": "all",
+      "season": "all"
+    }
+  ]
+}

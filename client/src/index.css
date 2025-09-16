@@ -1,0 +1,837 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(210, 40%, 98%);
+  --foreground: hsl(222.2, 84%, 4.9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(222.2, 84%, 4.9%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(222.2, 84%, 4.9%);
+  --primary: hsl(142, 76%, 36%);
+  --primary-foreground: hsl(355.7, 100%, 97.3%);
+  --secondary: hsl(217, 91%, 60%);
+  --secondary-foreground: hsl(222.2, 84%, 4.9%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --accent: hsl(24, 95%, 53%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --input: hsl(214.3, 31.8%, 91.4%);
+  --ring: hsl(142, 76%, 36%);
+  --chart-1: hsl(142, 76%, 36%);
+  --chart-2: hsl(217, 91%, 60%);
+  --chart-3: hsl(24, 95%, 53%);
+  --chart-4: hsl(43, 96%, 56%);
+  --chart-5: hsl(27, 87%, 67%);
+  --sidebar: hsl(180, 6.6667%, 97.0588%);
+  --sidebar-foreground: hsl(210, 25%, 7.8431%);
+  --sidebar-primary: hsl(142, 76%, 36%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --sidebar-accent-foreground: hsl(142, 76%, 36%);
+  --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
+  --sidebar-ring: hsl(142, 76%, 36%);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 1px 2px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 1px 2px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 2px 4px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 4px 6px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 8px 10px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(222.2, 84%, 4.9%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222.2, 84%, 4.9%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(142.1, 70.6%, 45.3%);
+  --primary-foreground: hsl(144.9, 80.4%, 10%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --accent: hsl(24, 95%, 53%);
+  --accent-foreground: hsl(222.2, 84%, 4.9%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(217.2, 32.6%, 17.5%);
+  --input: hsl(217.2, 32.6%, 17.5%);
+  --ring: hsl(142.4, 71.8%, 29.2%);
+  --chart-1: hsl(142, 76%, 36%);
+  --chart-2: hsl(217, 91%, 60%);
+  --chart-3: hsl(24, 95%, 53%);
+  --chart-4: hsl(43, 96%, 56%);
+  --chart-5: hsl(27, 87%, 67%);
+  --sidebar: hsl(228, 9.8039%, 10%);
+  --sidebar-foreground: hsl(0, 0%, 85.0980%);
+  --sidebar-primary: hsl(142, 76%, 36%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(205.7143, 70%, 7.8431%);
+  --sidebar-accent-foreground: hsl(142.1, 70.6%, 45.3%);
+  --sidebar-border: hsl(205.7143, 15.7895%, 26.0784%);
+  --sidebar-ring: hsl(142, 76%, 36%);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 1px 2px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 1px 2px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 2px 4px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 4px 6px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00), 0px 8px 10px -1px hsl(142, 76%, 36% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(142, 76%, 36% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+/* Enhanced Malayalam Typography */
+.malayalam-text {
+  font-family: "Noto Sans Malayalam", var(--font-sans);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  font-feature-settings: "kern" 1;
+  text-rendering: optimizeLegibility;
+}
+
+/* Agricultural Theme Gradients */
+.bg-gradient-agricultural {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+.bg-gradient-kerala {
+  background: linear-gradient(135deg, 
+    hsl(142, 76%, 36%) 0%, 
+    hsl(217, 91%, 60%) 35%,
+    hsl(24, 95%, 53%) 100%);
+}
+
+.bg-gradient-hero {
+  background: linear-gradient(135deg, 
+    hsl(142, 76%, 36%) 0%, 
+    hsl(142, 70%, 32%) 50%,
+    hsl(217, 91%, 60%) 100%);
+}
+
+/* Enhanced Chat Animations */
+.chat-message {
+  animation: slideInUp 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Voice Recording Enhanced Animation */
+.voice-recording {
+  animation: voicePulse 1.5s ease-in-out infinite;
+  position: relative;
+}
+
+.voice-recording::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  border: 2px solid var(--destructive);
+  border-radius: inherit;
+  animation: voiceRipple 1.5s ease-out infinite;
+}
+
+@keyframes voicePulse {
+  0%, 100% { 
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes voiceRipple {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+/* Enhanced Typing Indicator */
+.typing-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: var(--muted);
+  border-radius: 16px;
+}
+
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  animation: typingBounce 1.4s ease-in-out infinite both;
+}
+
+.typing-dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dot:nth-child(2) { animation-delay: -0.16s; }
+.typing-dot:nth-child(3) { animation-delay: 0s; }
+
+@keyframes typingBounce {
+  0%, 80%, 100% {
+    transform: scale(0.8) translateY(0);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1.2) translateY(-8px);
+    opacity: 1;
+  }
+}
+
+/* Enhanced Button Styles with Agricultural Theme */
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, hsl(142, 76%, 32%) 100%);
+  color: var(--primary-foreground);
+  border: none;
+  box-shadow: 0 4px 12px hsl(142, 76%, 36% / 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.6s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, hsl(142, 76%, 32%) 0%, hsl(142, 76%, 28%) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px hsl(142, 76%, 36% / 0.35);
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, var(--secondary) 0%, hsl(217, 91%, 56%) 100%);
+  color: var(--secondary-foreground);
+  border: none;
+  box-shadow: 0 4px 12px hsl(217, 91%, 60% / 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, hsl(217, 91%, 56%) 0%, hsl(217, 91%, 52%) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px hsl(217, 91%, 60% / 0.35);
+}
+
+/* Enhanced Card Styles */
+.card-agricultural {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px hsl(0, 0%, 0% / 0.06);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-agricultural::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card-agricultural:hover {
+  box-shadow: 0 8px 32px hsl(0, 0%, 0% / 0.12);
+  transform: translateY(-4px);
+}
+
+.card-agricultural:hover::before {
+  opacity: 1;
+}
+
+/* Status Badge Styles with Enhanced Design */
+.status-urgent {
+  background: linear-gradient(135deg, hsl(0, 84.2%, 60.2%) 0%, hsl(0, 84.2%, 56%) 100%);
+  color: hsl(210, 40%, 98%);
+  box-shadow: 0 2px 8px hsl(0, 84.2%, 60.2% / 0.3);
+}
+
+.status-high {
+  background: linear-gradient(135deg, hsl(24, 95%, 53%) 0%, hsl(24, 95%, 49%) 100%);
+  color: hsl(210, 40%, 98%);
+  box-shadow: 0 2px 8px hsl(24, 95%, 53% / 0.3);
+}
+
+.status-normal {
+  background: linear-gradient(135deg, hsl(142, 76%, 36%) 0%, hsl(142, 76%, 32%) 100%);
+  color: hsl(355.7, 100%, 97.3%);
+  box-shadow: 0 2px 8px hsl(142, 76%, 36% / 0.3);
+}
+
+.status-low {
+  background: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(217, 91%, 56%) 100%);
+  color: hsl(355.7, 100%, 97.3%);
+  box-shadow: 0 2px 8px hsl(217, 91%, 60% / 0.3);
+}
+
+/* Enhanced Form Styles for Agricultural Theme */
+.form-input-agricultural {
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.875rem 1.125rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--background);
+  color: var(--foreground);
+  position: relative;
+}
+
+.form-input-agricultural:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px hsl(142, 76%, 36% / 0.12);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.form-textarea-agricultural {
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.875rem 1.125rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--background);
+  color: var(--foreground);
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-textarea-agricultural:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px hsl(142, 76%, 36% / 0.12);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+/* Enhanced Loading States */
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--muted);
+  border-top: 3px solid var(--primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-dots {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.loading-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  animation: loadingBounce 1.4s infinite both;
+}
+
+.loading-dot:nth-child(1) { animation-delay: -0.32s; }
+.loading-dot:nth-child(2) { animation-delay: -0.16s; }
+.loading-dot:nth-child(3) { animation-delay: 0s; }
+
+@keyframes loadingBounce {
+  0%, 80%, 100% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* Enhanced Alert Styles */
+.alert-success {
+  background: linear-gradient(135deg, hsl(142, 76%, 96%) 0%, hsl(142, 76%, 94%) 100%);
+  border: 1px solid hsl(142, 76%, 36%);
+  border-left: 4px solid hsl(142, 76%, 36%);
+  color: hsl(142, 76%, 20%);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px hsl(142, 76%, 36% / 0.1);
+}
+
+.alert-error {
+  background: linear-gradient(135deg, hsl(0, 84.2%, 96%) 0%, hsl(0, 84.2%, 94%) 100%);
+  border: 1px solid hsl(0, 84.2%, 60.2%);
+  border-left: 4px solid hsl(0, 84.2%, 60.2%);
+  color: hsl(0, 84.2%, 20%);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px hsl(0, 84.2%, 60.2% / 0.1);
+}
+
+.alert-warning {
+  background: linear-gradient(135deg, hsl(24, 95%, 96%) 0%, hsl(24, 95%, 94%) 100%);
+  border: 1px solid hsl(24, 95%, 53%);
+  border-left: 4px solid hsl(24, 95%, 53%);
+  color: hsl(24, 95%, 20%);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px hsl(24, 95%, 53% / 0.1);
+}
+
+/* Image Upload Drag and Drop Styling */
+.drag-active {
+  border-color: var(--primary) !important;
+  background: linear-gradient(135deg, hsl(142, 76%, 96%) 0%, hsl(142, 76%, 98%) 100%) !important;
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px hsl(142, 76%, 36% / 0.15);
+}
+
+/* Voice Input Status Indicator */
+.voice-status {
+  position: absolute;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--destructive) 0%, hsl(0, 84.2%, 56%) 100%);
+  color: var(--destructive-foreground);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 20;
+  box-shadow: 0 4px 12px hsl(0, 84.2%, 60.2% / 0.3);
+  animation: voiceStatusPulse 2s ease-in-out infinite;
+}
+
+.voice-status::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--destructive);
+}
+
+@keyframes voiceStatusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+/* Custom Scrollbar for Chat */
+.chat-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat-scroll::-webkit-scrollbar-track {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--muted-foreground) 0%, hsl(215.4, 16.3%, 42%) 100%);
+  border-radius: 4px;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, var(--foreground) 0%, hsl(222.2, 84%, 8%) 100%);
+}
+
+/* Enhanced Accessibility */
+.focus-visible:focus {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px hsl(142, 76%, 36% / 0.2);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive Design Enhancements */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .chat-message {
+    margin-bottom: 1rem;
+  }
+  
+  .chat-message .max-w-md {
+    max-width: 90%;
+  }
+  
+  .mobile-input-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .mobile-input-group .flex-1 {
+    width: 100%;
+  }
+  
+  .malayalam-text {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    min-height: 48px;
+    font-size: 1rem;
+    padding: 0.875rem 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .language-toggle-mobile {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+  }
+  
+  .language-toggle-mobile button {
+    width: 100%;
+    justify-content: center;
+    min-height: 44px;
+  }
+  
+  .stats-grid-mobile {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .heading-responsive {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-responsive {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  
+  .container-mobile {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .card-agricultural {
+    margin: 0.5rem 0;
+  }
+}
+
+/* Large Screen Optimizations */
+@media (min-width: 1200px) {
+  .chat-container-large {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .chat-message .max-w-md {
+    max-width: 65%;
+  }
+  
+  .malayalam-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+  }
+}
+
+/* Touch Device Optimizations */
+@media (pointer: coarse) {
+  button, 
+  input[type="button"], 
+  input[type="submit"],
+  .btn {
+    min-height: 48px;
+    min-width: 48px;
+    padding: 0.875rem 1.75rem;
+    touch-action: manipulation;
+  }
+  
+  .touch-optimized {
+    padding: 1.25rem;
+    margin: 0.75rem 0;
+  }
+  
+  .voice-recording {
+    transform: scale(1.1);
+  }
+}
+
+/* Landscape Mobile Optimizations */
+@media (max-height: 500px) and (orientation: landscape) {
+  .mobile-landscape-optimize {
+    height: 65vh;
+    overflow-y: auto;
+  }
+  
+  .mobile-landscape-header {
+    padding: 0.5rem 1rem;
+  }
+  
+  .chat-message {
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  :root {
+    --border: hsl(0, 0%, 20%);
+    --ring: hsl(0, 0%, 10%);
+    --muted: hsl(0, 0%, 95%);
+    --muted-foreground: hsl(0, 0%, 10%);
+  }
+  
+  .dark {
+    --border: hsl(0, 0%, 80%);
+    --ring: hsl(0, 0%, 90%);
+    --muted: hsl(0, 0%, 15%);
+    --muted-foreground: hsl(0, 0%, 90%);
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .chat-message {
+    animation: none;
+  }
+  
+  .voice-recording {
+    animation: none;
+  }
+  
+  .typing-dot {
+    animation: none;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .no-print,
+  .voice-status,
+  .loading-spinner,
+  .typing-indicator {
+    display: none !important;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+  
+  .card-agricultural {
+    border: 1px solid black;
+    box-shadow: none;
+    page-break-inside: avoid;
+  }
+  
+  .malayalam-text {
+    font-family: "Noto Sans Malayalam", serif;
+  }
+}
+
+/* Performance Optimizations */
+.will-change-transform {
+  will-change: transform;
+}
+
+.will-change-auto {
+  will-change: auto;
+}
+
+/* Custom Utility Classes */
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass-effect {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Agriculture-specific icon styles */
+.icon-agricultural {
+  filter: drop-shadow(0 2px 4px hsl(142, 76%, 36% / 0.2));
+  transition: filter 0.3s ease;
+}
+
+.icon-agricultural:hover {
+  filter: drop-shadow(0 4px 8px hsl(142, 76%, 36% / 0.3));
+}
+
+/* Enhanced message bubbles */
+.message-bubble-farmer {
+  background: linear-gradient(135deg, var(--primary) 0%, hsl(142, 76%, 40%) 100%);
+  color: var(--primary-foreground);
+  border-radius: 1.25rem 1.25rem 0.25rem 1.25rem;
+  box-shadow: 0 4px 12px hsl(142, 76%, 36% / 0.2);
+}
+
+.message-bubble-ai {
+  background: var(--muted);
+  color: var(--foreground);
+  border-radius: 1.25rem 1.25rem 1.25rem 0.25rem;
+  box-shadow: 0 2px 8px hsl(0, 0%, 0% / 0.1);
+}
+
+/* Language toggle enhanced styles */
+.language-toggle {
+  background: var(--muted);
+  border-radius: 0.75rem;
+  padding: 0.25rem;
+  box-shadow: inset 0 2px 4px hsl(0, 0%, 0% / 0.1);
+}
+
+.language-toggle-active {
+  background: linear-gradient(135deg, var(--primary) 0%, hsl(142, 76%, 32%) 100%);
+  color: var(--primary-foreground);
+  box-shadow: 0 2px 4px hsl(142, 76%, 36% / 0.3);
+  transform: translateY(-1px);
+}
+
+/* Status indicators */
+.status-online {
+  background: linear-gradient(135deg, hsl(120, 100%, 35%) 0%, hsl(120, 100%, 40%) 100%);
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Weather and agricultural data visualization */
+.weather-card {
+  background: linear-gradient(135deg, 
+    hsl(200, 100%, 85%) 0%, 
+    hsl(200, 100%, 90%) 50%,
+    hsl(200, 100%, 95%) 100%);
+  border: 1px solid hsl(200, 50%, 80%);
+}
+
+.crop-health-good {
+  background: linear-gradient(135deg, hsl(120, 60%, 85%) 0%, hsl(120, 60%, 90%) 100%);
+  border-left: 4px solid hsl(120, 60%, 50%);
+}
+
+.crop-health-warning {
+  background: linear-gradient(135deg, hsl(45, 90%, 85%) 0%, hsl(45, 90%, 90%) 100%);
+  border-left: 4px solid hsl(45, 90%, 50%);
+}
+
+.crop-health-critical {
+  background: linear-gradient(135deg, hsl(0, 80%, 85%) 0%, hsl(0, 80%, 90%) 100%);
+  border-left: 4px solid hsl(0, 80%, 50%);
+}
